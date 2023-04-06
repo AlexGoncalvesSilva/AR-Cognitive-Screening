@@ -37,7 +37,7 @@ public class TestNamingLogic : MonoBehaviour
 
     public void correctMatch () 
     {
-        matchsNaming++;
+        matchsNaming++; 
         scoreNaming++;
         if (matchsNaming >= 3)
         {
