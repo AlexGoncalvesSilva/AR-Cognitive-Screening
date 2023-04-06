@@ -4,26 +4,19 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
-public class NamingTest : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerEnterHandler, IPointerUpHandler
+public class MatchItem : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerEnterHandler, IPointerUpHandler
 {
 
-    static NamingTest hoverItem;
+    static MatchItem hoverItem;
 
     public GameObject linePrefab;
     public string itemName;
-
+    
     private GameObject line;
-
-    public int score;
-
-    void Start()
-    {
-        
-    }
 
     void Update()
     {
-        
+       
     }
 
     public void OnPointerDown(PointerEventData eventData)
@@ -49,12 +42,21 @@ public class NamingTest : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoi
             UpdateLine(hoverItem.transform.position);
             Destroy(hoverItem);
             Destroy(this);
-            score++;
+            TestNamingLogic.instance.correctMatch();
+        }
+        else if (!this.Equals(hoverItem) && !itemName.Equals(hoverItem.itemName))
+        {
+            UpdateLine(hoverItem.transform.position);
+            Destroy(hoverItem);
+            Destroy(this);
+            Debug.Log("Errado");
+            TestNamingLogic.instance.makeAMatch();
         }
         else
         {
             Destroy(line);
         }
+        
     }
 
     void UpdateLine(Vector3 position)
