@@ -4,5 +4,16 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
-  m_configObjects: {}
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/New Scene.unity
+    guid: db8673f73bec52145bc8fffcd6322a43
+  - enabled: 1
+    path: Assets/Scenes/ArScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 5b0d31c32e47380408d16f575bd83b95, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 2df6544d88281004eaff29b57b22df7c, type: 2}
+    com.unity.xr.magicleap.magic_leap_settings: {fileID: 11400000, guid: e8c9dcd712c5b094e9aff5d4759327d5, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 94c826a791e16b54783e2538a82a0313, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: c961282c70abbb046929859db6cafd51, type: 2}
