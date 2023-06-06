@@ -21,10 +21,6 @@ public class WordGame : MonoBehaviour
         // Instanciar o prefab de imagem correspondente à palavra clicada
         GameObject wordImage = Instantiate(wordImagePrefabs[order], localImages.transform);
 
-    }
-
-    private void Update()
-    {
         CheckOrder();
     }
 
