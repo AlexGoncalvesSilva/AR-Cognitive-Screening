@@ -42,3 +42,6 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: LineLayer
+    uniqueID: 1417281643
+    locked: 0
