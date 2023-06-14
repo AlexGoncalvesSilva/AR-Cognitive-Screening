@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/New Scene 1.unity
     guid: 3f1ed3ee91a3d02459f30fa962635a1b
   - enabled: 1
-    path: Assets/Scenes/New Scene.unity
+    path: Assets/Scenes/AR.unity
     guid: db8673f73bec52145bc8fffcd6322a43
   - enabled: 1
     path: Assets/Scenes/ArScene.unity
