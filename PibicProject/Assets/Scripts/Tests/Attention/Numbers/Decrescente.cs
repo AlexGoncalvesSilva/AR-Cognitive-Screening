@@ -10,6 +10,8 @@ public class Decrescente : MonoBehaviour
 
     public GameObject[] numberImagePrefabs;
     public GameObject localNumbers;
+    public GameObject nextButton;
+    public GameObject panelConcluido;
 
     public void AddNumber(int number, int order)
     {
@@ -40,11 +42,17 @@ public class Decrescente : MonoBehaviour
             if (isCorrect)
             {
                 Debug.Log("Sequência correta em ordem Decrescente!");
+                nextButton.SetActive(true);
             }
             else
             {
                 Debug.Log("Sequência incorreta em ordem Decrescente!");
+                nextButton.SetActive(true);
             }
         }
+    }
+    public void NextButton()
+    {
+        panelConcluido.SetActive(true);
     }
 }

@@ -9,7 +9,9 @@ public class Crescente : MonoBehaviour
     private List<int> playerOrder = new List<int>();
 
     public GameObject[] numberImagePrefabs;
-    public GameObject localNumbers; 
+    public GameObject localNumbers;
+    public GameObject buttonNext;
+    public GameObject decrescentPanel;
 
     public void AddNumber(int number, int order)
     {
@@ -40,11 +42,18 @@ public class Crescente : MonoBehaviour
             if (isCorrect)
             {
                 Debug.Log("Sequência correta em ordem crescente!");
+                buttonNext.SetActive(true);
             }
             else
             {
                 Debug.Log("Sequência incorreta em ordem crescente!");
+                buttonNext.SetActive(true);
             }
         }
+    }
+
+    public void NextButton()
+    {
+        decrescentPanel.SetActive(true);
     }
 }

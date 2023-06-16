@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class GetTouch : MonoBehaviour
 {
+    public GameObject touchController;
+
     // Update is called once per frame
     void Update()
     {
@@ -29,6 +31,8 @@ public class GetTouch : MonoBehaviour
             {
                 Color newColor = new Color(Random.Range(0.0f, 1.0f), Random.Range(0.0f, 1.0f), Random.Range(0.0f, 1.0f));
                 hit.collider.GetComponent<MeshRenderer>().material.color = newColor;
+                ControllersPanels.instance.openPanel();
+                touchController.SetActive(false);
             }
         }
     }

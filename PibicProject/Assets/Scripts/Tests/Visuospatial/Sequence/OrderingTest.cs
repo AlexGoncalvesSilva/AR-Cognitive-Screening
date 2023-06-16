@@ -13,6 +13,8 @@ public class OrderingTest : MonoBehaviour
 
     public TextMeshProUGUI selectedSequenceText;
 
+    public GameObject panelConcluido;
+
     private void Start()
     {
         // Configurar os botões para chamar os métodos AddNumber e AddLetter quando clicados
@@ -89,10 +91,12 @@ public class OrderingTest : MonoBehaviour
             if (isCorrect)
             {
                 Debug.Log("Sequência correta!");
+                panelConcluido.SetActive(true);
             }
             else
             {
                 Debug.Log("Sequência incorreta!");
+                panelConcluido.SetActive(true);
             }
         }
     }

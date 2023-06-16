@@ -12,6 +12,8 @@ public class AttentionLetters : MonoBehaviour
     private List<char> letterSequence = new List<char> { 'F', 'B', 'A', 'C', 'M', 'N', 'A', 'A', 'J', 'K', 'L', 'B', 'A', 'F', 'A', 'K', 'D', 'E', 'A', 'A', 'A', 'J', 'A', 'M', 'O', 'F', 'A', 'A', 'B' };
     private int currentLetterIndex = 0;
 
+    public GameObject panelConcluido;
+
     void Start()
     {
         ShowNextLetter();
@@ -33,6 +35,7 @@ public class AttentionLetters : MonoBehaviour
         else
         {
             Debug.Log("Game over. Final score: " + score);
+            panelConcluido.SetActive(true);
         }
     }
 
