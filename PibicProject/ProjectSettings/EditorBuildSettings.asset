@@ -6,14 +6,23 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: ad7093b85099e584abce73667319c47d
+  - enabled: 1
+    path: Assets/Scenes/ArScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/DrawCubeScene.unity
+    guid: 32f9ea9eeb9b597489798d20838c8d4c
+  - enabled: 1
+    path: Assets/Scenes/DrawClockScene.unity
+    guid: aad2511fc86e8a14e9dc8d11fde737fa
+  - enabled: 1
     path: Assets/Scenes/New Scene 1.unity
     guid: 3f1ed3ee91a3d02459f30fa962635a1b
   - enabled: 1
     path: Assets/Scenes/AR.unity
     guid: db8673f73bec52145bc8fffcd6322a43
-  - enabled: 1
-    path: Assets/Scenes/ArScene.unity
-    guid: 9fc0d4010bbf28b4594072e72b8655ab
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 5b0d31c32e47380408d16f575bd83b95, type: 2}
     UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 2df6544d88281004eaff29b57b22df7c, type: 2}

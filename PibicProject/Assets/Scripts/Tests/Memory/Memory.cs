@@ -5,6 +5,7 @@ using UnityEngine;
 public class Memory : MonoBehaviour
 {
     public GameObject panelMemoryTest;
+    public GameObject panelMemoryTest2;
 
     // Start is called before the first frame update
     void Start()
@@ -18,8 +19,13 @@ public class Memory : MonoBehaviour
         
     }
     
-    public void start()
+    public void start1()
     {
         panelMemoryTest.SetActive(true);
+    }
+
+    public void start2()
+    {
+        panelMemoryTest2.SetActive(true);
     }
 }

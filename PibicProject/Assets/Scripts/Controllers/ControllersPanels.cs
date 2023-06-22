@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ControllersPanels : MonoBehaviour
 {
@@ -20,5 +21,9 @@ public class ControllersPanels : MonoBehaviour
     {
         testCount++;
         panelsTests[testCount].SetActive(true);
+        if (testCount >= 7)
+        {
+            SceneManager.LoadScene(2);
+        }
     }
 }

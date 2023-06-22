@@ -12,6 +12,8 @@ public class WordGame : MonoBehaviour
     public GameObject[] wordImagePrefabs;
     public GameObject localImages;
 
+    public GameObject panelConcluido;
+
     public void AddWord(string word, int order)
     {
         playerOrder.Add(order);
@@ -30,6 +32,7 @@ public class WordGame : MonoBehaviour
         if ((playerOrder.Count == correctOrder.Length))
         {
             Debug.Log("Sequecnia correta");
+            panelConcluido.SetActive(true);
         }
 
         for (int i = 0; i < playerOrder.Count; i++)
@@ -38,6 +41,7 @@ public class WordGame : MonoBehaviour
             {
                 // O jogador cometeu um erro na ordem
                 Debug.Log("Sequência incorreta!");
+
                 return;
             }
         }

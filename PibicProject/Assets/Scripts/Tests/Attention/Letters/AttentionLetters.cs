@@ -9,7 +9,7 @@ public class AttentionLetters : MonoBehaviour
     public Button answerButton;
     public int score = 0;
 
-    private List<char> letterSequence = new List<char> { 'F', 'B', 'A', 'C', 'M', 'N', 'A', 'A', 'J', 'K', 'L', 'B', 'A', 'F', 'A', 'K', 'D', 'E', 'A', 'A', 'A', 'J', 'A', 'M', 'O', 'F', 'A', 'A', 'B' };
+    private List<char> letterSequence = new List<char> { 'F', 'B', 'A', 'C', 'M', 'N', 'A', 'J', 'A', 'K', 'L', 'B', 'A', 'F', 'A', 'K', 'A', 'E', 'A', 'D', 'A', 'J', 'A', 'M', 'O', 'F', 'A', 'B', 'A'};
     private int currentLetterIndex = 0;
 
     public GameObject panelConcluido;

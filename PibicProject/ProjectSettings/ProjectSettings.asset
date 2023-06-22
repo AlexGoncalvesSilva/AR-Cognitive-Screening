@@ -150,11 +150,7 @@ PlayerSettings:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  - {fileID: 7586015723745057823, guid: c961282c70abbb046929859db6cafd51, type: 2}
-  - {fileID: 11400000, guid: e8c9dcd712c5b094e9aff5d4759327d5, type: 2}
   - {fileID: 11400000, guid: f74b1783c6e8bac41b8906edc9a7503b, type: 2}
-  - {fileID: 2089568733283752152, guid: 94c826a791e16b54783e2538a82a0313, type: 2}
-  - {fileID: 4800000, guid: c9f956787b1d945e7b36e0516201fc76, type: 3}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   m_HolographicPauseOnTrackingLoss: 1

@@ -8,9 +8,25 @@ public class ButtonBack : MonoBehaviour
 
     public GameObject[] panelsTests;
 
+    public string nomeDoScriptParaDesativar;
+
     public void backButton(int i)
     {
         panelsTests[i].SetActive(false);
         touchController.SetActive(true);
+        AtivarScript();
+    }
+
+    public void AtivarScript()
+    {
+        MonoBehaviour[] scriptsEncontrados = FindObjectsOfType<MonoBehaviour>();
+        foreach (MonoBehaviour script in scriptsEncontrados)
+        {
+            if (script.GetType().Name == nomeDoScriptParaDesativar)
+            {
+                script.enabled = true;
+                break;
+            }
+        }
     }
 }

@@ -6,6 +6,9 @@ public class GetTouch : MonoBehaviour
 {
     public GameObject touchController;
 
+    public string nomeDoScriptParaDesativar;
+
+
     // Update is called once per frame
     void Update()
     {
@@ -33,6 +36,20 @@ public class GetTouch : MonoBehaviour
                 hit.collider.GetComponent<MeshRenderer>().material.color = newColor;
                 ControllersPanels.instance.openPanel();
                 touchController.SetActive(false);
+                DesativarScript();
+            }
+        }
+    }
+
+    public void DesativarScript()
+    {
+        MonoBehaviour[] scriptsEncontrados = FindObjectsOfType<MonoBehaviour>();
+        foreach (MonoBehaviour script in scriptsEncontrados)
+        {
+            if (script.GetType().Name == nomeDoScriptParaDesativar)
+            {
+                script.enabled = false;
+                break;
             }
         }
     }

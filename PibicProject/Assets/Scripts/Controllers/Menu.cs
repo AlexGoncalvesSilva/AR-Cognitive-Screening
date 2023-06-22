@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class Menu : MonoBehaviour
 {
@@ -9,7 +10,11 @@ public class Menu : MonoBehaviour
     public GameObject panel2;
     public GameObject panel3;
 
+    public GameObject panelDados1;
+    public GameObject panelDados2;
+
     public static Menu instance;
+
 
     private void Awake()
     {
@@ -33,6 +38,12 @@ public class Menu : MonoBehaviour
         panel3.SetActive(false);
     }
 
+    public void closeDados()
+    {
+        panelDados1.SetActive(false);
+        panelDados2.SetActive(false);
+    }
+
     public void next(int i)
     {
         if (i == 1)
@@ -42,6 +53,14 @@ public class Menu : MonoBehaviour
         if (i == 2)
         {
             panel3.SetActive(true);
+        }
+    }
+
+    public void nextDado(int i) 
+    {
+        if (i == 1)
+        {
+            panelDados2.SetActive(true);
         }
     }
 
