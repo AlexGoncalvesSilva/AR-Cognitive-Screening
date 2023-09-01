@@ -39,6 +39,7 @@ public class TestNamingLogic : MonoBehaviour
     {
         matchsNaming++; 
         scoreNaming++;
+        Score.instance.AddScore(1);
         if (matchsNaming >= 3)
         {
             panelTestComplete.SetActive(true);

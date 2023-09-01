@@ -43,6 +43,7 @@ public class Decrescente : MonoBehaviour
             {
                 Debug.Log("Sequência correta em ordem Decrescente!");
                 nextButton.SetActive(true);
+                Score.instance.AddScore(1);
             }
             else
             {

@@ -29,6 +29,7 @@ public class Abstraction : MonoBehaviour
     public void correctAnswer(Button button)
     {
         score++;
+        Score.instance.AddScore(1);
 
         // Atualizar a interface
         nextStage();

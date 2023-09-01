@@ -20,4 +20,9 @@ public class ChangeScene : MonoBehaviour
     {
         SceneManager.LoadScene(3);
     }
+
+    public void drawClockEnglishScene()
+    {
+        SceneManager.LoadScene(7);
+    }
 }

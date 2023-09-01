@@ -32,6 +32,7 @@ public class WordGame2 : MonoBehaviour
         {
             Debug.Log("Sequecnia correta");
             panelConcluido.SetActive(true);
+            Score.instance.AddScore(4);
         }
 
         for (int i = 0; i < playerOrder.Count; i++)

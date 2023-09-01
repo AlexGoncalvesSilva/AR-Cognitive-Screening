@@ -43,6 +43,7 @@ public class Crescente : MonoBehaviour
             {
                 Debug.Log("Sequência correta em ordem crescente!");
                 buttonNext.SetActive(true);
+                Score.instance.AddScore(1);
             }
             else
             {

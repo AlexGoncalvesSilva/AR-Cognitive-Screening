@@ -16,6 +16,8 @@ public class PlaceObject : MonoBehaviour
     private ARPlaneManager aRPlaneManager;
     private List<ARRaycastHit> hits = new List<ARRaycastHit>();
 
+    public string nomeDoScriptParaDesativar;
+
     private void Awake()
     {
         aRRaycastManager= GetComponent<ARRaycastManager>();
@@ -48,6 +50,20 @@ public class PlaceObject : MonoBehaviour
             {
                 Pose pose = hit.pose;
                 GameObject obj = Instantiate(prefab, pose.position, pose.rotation);
+                DesativarScript();
+            }
+        }
+    }
+
+    public void DesativarScript()
+    {
+        MonoBehaviour[] scriptsEncontrados = FindObjectsOfType<MonoBehaviour>();
+        foreach (MonoBehaviour script in scriptsEncontrados)
+        {
+            if (script.GetType().Name == nomeDoScriptParaDesativar)
+            {
+                script.enabled = false;
+                break;
             }
         }
     }

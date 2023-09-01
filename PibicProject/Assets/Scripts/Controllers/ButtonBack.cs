@@ -13,6 +13,7 @@ public class ButtonBack : MonoBehaviour
     public void backButton(int i)
     {
         panelsTests[i].SetActive(false);
+        TimerManager.instance.StopTimer();
         touchController.SetActive(true);
         AtivarScript();
     }

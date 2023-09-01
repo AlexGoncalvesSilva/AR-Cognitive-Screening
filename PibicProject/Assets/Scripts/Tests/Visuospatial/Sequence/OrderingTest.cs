@@ -92,6 +92,7 @@ public class OrderingTest : MonoBehaviour
             {
                 Debug.Log("Sequência correta!");
                 panelConcluido.SetActive(true);
+                Score.instance.AddScore(2);
             }
             else
             {

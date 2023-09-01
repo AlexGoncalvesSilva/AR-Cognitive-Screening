@@ -13,6 +13,8 @@ public class Menu : MonoBehaviour
     public GameObject panelDados1;
     public GameObject panelDados2;
 
+    public GameObject panelIdioma;
+
     public static Menu instance;
 
 
@@ -23,7 +25,12 @@ public class Menu : MonoBehaviour
 
     public void startTest()
     {
-        SceneManager.LoadScene("ArScene");
+        SceneManager.LoadScene("ArScenePort");
+    }
+
+    public void startEnglishTest()
+    {
+        SceneManager.LoadScene("ArSceneIng");
     }
 
     public void about()
@@ -62,6 +69,16 @@ public class Menu : MonoBehaviour
         {
             panelDados2.SetActive(true);
         }
+    }
+
+    public void closeLanguage()
+    {
+        panelIdioma.SetActive(false);
+    }
+
+    public void englishChosed()
+    {
+        SceneManager.LoadScene("MenuIng");
     }
 
 }

@@ -36,6 +36,11 @@ public class AttentionLetters : MonoBehaviour
         {
             Debug.Log("Game over. Final score: " + score);
             panelConcluido.SetActive(true);
+            if(score >= 9) 
+            {
+                Debug.Log("Acertou o suficiente");
+                Score.instance.AddScore(1);
+            }
         }
     }
 
@@ -51,11 +56,11 @@ public class AttentionLetters : MonoBehaviour
         answerButton.interactable = false;
         if (letterSequence[currentLetterIndex - 1] == 'A')
         {
-            score += 10;
+            score += 1;
         }
         else
         {
-            score -= 10;
+            score -= 1;
         }
        // ShowNextLetter();
     }
