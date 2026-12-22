@@ -1,4 +1,4 @@
-# PibicProject
+# AR-Cognitive-Screening
 
 Augmented Reality (AR) mobile application built in Unity for PIBIC research, adapting the MoCA (Montreal Cognitive Assessment) screening protocol for older adults at risk of cognitive decline or dementia.
 
